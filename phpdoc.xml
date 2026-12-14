@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpdoc>
+    <title>RideRentPro API Documentation</title>
+    <paths>
+        <!-- Source directories to document -->
+        <path>app</path>
+        <path>core</path>
+        <path>models</path>
+        <path>app/controllers</path>
+    </paths>
+    <files>
+        <!-- Exclude views and public assets from API docs -->
+        <ignore>
+            <pattern>views/*</pattern>
+            <pattern>public/*</pattern>
+            <pattern>assets/*</pattern>
+        </ignore>
+    </files>
+    <phpdocfile>
+        <target>docs/api</target>
+    </phpdocfile>
+</phpdoc>
